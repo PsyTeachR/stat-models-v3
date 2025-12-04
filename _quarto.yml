@@ -1,0 +1,35 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "Statistical Models in Psychology and Neuroscience: A Survey"
+  author: "Dale J. Barr"
+  date: "12/24/2024"
+  chapters:
+    - index.qmd
+    - intro-placeholder.qmd
+    - corr-and-reg.qmd
+    - multiple-reg.qmd
+    - interactions.qmd
+    - mixed-effects.qmd
+    - multivariate.qmd
+    - path.qmd
+    - mediation.qmd
+    - cfa.qmd
+    - references.qmd
+    - glossary.qmd
+#    - notation.qmd
+
+bibliography: references.bib
+csl: apa.csl
+
+format:
+  html:
+    css: glossary.css
+    theme:
+      light: default
+      dark: cyborg
+
+filters:
+  - nutshell
